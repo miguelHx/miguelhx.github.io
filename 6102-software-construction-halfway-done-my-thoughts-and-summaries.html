@@ -16,13 +16,13 @@
 
     <meta property="og:type" content="article"/>
     <meta property="og:title" content="6.102 - Software Construction - Halfway done, my thoughts and summaries"/>
-    <meta property="og:description" content="So far, I like this course. My pace has been pretty slow though. I went up to 09: Equality. 2nd half will be 10: Functional Programming and the rest. I reviewed some git version control and typescript basics. The typescript basics included mutating vs. reassigning, arrays/maps/sets, variable declarations …"/>
+    <meta property="og:description" content="So far, I like this course. My pace has been pretty slow though. I went up to 09: Equality. 2nd half will be 10: Functional Programming and the rest. Here is a link to the course website: https://web.mit.edu/6.102/www/sp26/ I reviewed some git version …"/>
     <meta property="og:site_name" content="Miguel's Blog Website" />
     <meta property="og:url" content="https://blog.miguelhx.com/6102-software-construction-halfway-done-my-thoughts-and-summaries.html"/>
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="6.102 - Software Construction - Halfway done, my thoughts and summaries">
-    <meta name="twitter:description" content="So far, I like this course. My pace has been pretty slow though. I went up to 09: Equality. 2nd half will be 10: Functional Programming and the rest. I reviewed some git version control and typescript basics. The typescript basics included mutating vs. reassigning, arrays/maps/sets, variable declarations …">
+    <meta name="twitter:description" content="So far, I like this course. My pace has been pretty slow though. I went up to 09: Equality. 2nd half will be 10: Functional Programming and the rest. Here is a link to the course website: https://web.mit.edu/6.102/www/sp26/ I reviewed some git version …">
     <meta name="twitter:url" content="https://blog.miguelhx.com/6102-software-construction-halfway-done-my-thoughts-and-summaries.html">
 
     <!-- Feed -->
@@ -97,9 +97,10 @@
 
       <div class="col-main w3-container">
         <section id="content">
-          <p>So far, I like this course.  My pace has been pretty slow though.  I went up to 09:  Equality.  2nd half will be 10:  Functional Programming and the rest.  </p>
+          <p>So far, I like this course.  My pace has been pretty slow though.  I went up to 09:  Equality.  2nd half will be 10:  Functional Programming and the rest.</p>
+<p>Here is a link to the course website:  <a href="https://web.mit.edu/6.102/www/sp26/">https://web.mit.edu/6.102/www/sp26/</a></p>
 <p>I reviewed some git version control and typescript basics.  The typescript basics included mutating vs. reassigning, arrays/maps/sets, variable declarations, objects, enumerations, APIs, and programming toolbox.</p>
-<p>The readings were interesting.  The main themes were to make software safe from bugs, ready for change, and easy to understand.  Will be putting the objectives and summaries here, so that I can have it in one place if I decided to revisit/review.  Here are my thoughts on each reading:</p>
+<p>The main themes were to make software safe from bugs, ready for change, and easy to understand.  Will be putting the objectives and summaries here, so that I can have it in one place if I decided to revisit/review.  Here are my thoughts on each reading:</p>
 <h1>Reading 1:  Static Checking</h1>
 <p>Two main topics in this reading.  Static typing and the big three properties of good software.  Went over some basics of types and static typing.  Static typing prevents a large class of bugs from infecting programs.  So, TypeScript is a statically typed language, which compiles into JavaScript, a dynamically typed language.</p>
 <p>Interesting design choice by JavaScript’s designers was to do no checking for many dynamic cases.  For example, when a string or array index is out of bounds, or a key is not found in a map, JavaScript returns the special value undefined, rather than throwing an error as Python would.  No checking makes bugs harder to find than they might otherwise be, because the special values can propagate through further computations until a failure finally occurs much farther away from the original mistake in the code.</p>
